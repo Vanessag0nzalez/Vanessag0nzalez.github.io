@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanessa Gonzalez | Industrial Engineer</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Arial,sans-serif;background:#faf9fc;color:#30313d;line-height:1.7}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid #eeeaf3}
+.logo{font-size:22px;font-weight:700;color:#7168aa}
+.nav-links{display:flex;gap:28px}.nav-links a{font-size:14px;color:#555665;transition:.3s}.nav-links a:hover{color:#7168aa}
+.hero{min-height:82vh;display:flex;align-items:center;padding:80px 7%;background:radial-gradient(circle at 85% 20%,#e9e4ff 0,transparent 30%),radial-gradient(circle at 10% 80%,#e3f5ef 0,transparent 28%),#faf9fc}
+.hero-container{max-width:1150px;width:100%;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:70px}
+.intro-label{display:inline-block;padding:8px 15px;background:#eeeaff;color:#675e9b;border-radius:30px;font-size:13px;font-weight:600;margin-bottom:20px}
+.hero h1{font-size:clamp(45px,7vw,72px);line-height:1.05;letter-spacing:-2px;color:#2f3040;margin-bottom:20px}
+.hero h1 span{color:#7168aa}.hero h2{font-size:22px;font-weight:500;color:#686978;margin-bottom:22px}.hero-description{max-width:600px;font-size:17px;color:#666775}
+.hero-buttons{display:flex;gap:15px;margin-top:30px}.button{padding:12px 22px;border-radius:10px;font-size:14px;font-weight:600;transition:.3s}
+.primary-button{background:#7168aa;color:white;box-shadow:0 8px 20px rgba(113,104,170,.2)}.primary-button:hover{transform:translateY(-3px);background:#625a99}
+.secondary-button{background:white;color:#5f5a78;border:1px solid #e3dfed}.secondary-button:hover{transform:translateY(-3px);border-color:#bcb5d9}
+.profile-area{position:relative;display:flex;justify-content:center;align-items:center;min-height:430px}
+.photo-background{position:absolute;width:340px;height:340px;border-radius:50%;background:linear-gradient(135deg,#e8e3ff,#dff3ec)}
+.profile-photo{position:relative;z-index:2;width:280px;height:350px;object-fit:cover;border-radius:140px 140px 30px 30px;border:8px solid white;box-shadow:0 20px 50px rgba(60,55,90,.15)}
+.floating-card{position:absolute;z-index:3;padding:13px 17px;background:white;border-radius:14px;box-shadow:0 12px 35px rgba(50,45,70,.12);font-size:13px;font-weight:600;color:#555665}
+.card-one{top:35px;right:0}.card-two{bottom:35px;left:0}
+main{max-width:1100px;margin:auto;padding:80px 25px}section{margin-bottom:80px}.section-heading{margin-bottom:35px}.section-heading span{font-size:13px;font-weight:700;color:#7168aa;text-transform:uppercase;letter-spacing:2px}.section-heading h2{font-size:36px;color:#30313d;margin-top:5px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.about-card{background:white;padding:30px;border-radius:18px;border:1px solid #eeeaf3;box-shadow:0 8px 30px rgba(50,45,70,.04)}.about-card p{color:#656674;font-size:16px}
+.education-list{display:grid;gap:18px}.education-item{display:grid;grid-template-columns:70px 1fr;gap:20px;padding:25px;background:white;border-radius:16px;border:1px solid #eeeaf3;transition:.3s}.education-item:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(50,45,70,.07)}
+.education-icon{width:55px;height:55px;display:flex;align-items:center;justify-content:center;border-radius:15px;background:#eeeaff;font-size:23px}.education-item h3{color:#363743;margin-bottom:4px}.education-item p{color:#777887;font-size:14px}
+.experience-card{background:white;padding:35px;border-radius:18px;border:1px solid #eeeaf3;box-shadow:0 8px 30px rgba(50,45,70,.04)}.experience-top{display:flex;justify-content:space-between;gap:20px;margin-bottom:18px}.experience-card h3{font-size:21px;color:#343542}.company{color:#7168aa;font-weight:600}.date{color:#8a8b98;font-size:14px;white-space:nowrap}.experience-card p{color:#666775}.experience-list{margin-top:18px;padding-left:20px}.experience-list li{margin-bottom:8px;color:#666775}
+.skills-container{display:flex;flex-wrap:wrap;gap:12px}.skill{padding:11px 18px;background:white;border:1px solid #e7e2f0;border-radius:30px;color:#5f5a78;font-size:14px;font-weight:600;transition:.3s}.skill:hover{background:#eeeaff;border-color:#d9d2ee;transform:translateY(-2px)}
+.languages{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.language{background:white;padding:25px;border-radius:16px;border:1px solid #eeeaf3}.language h3{margin-bottom:5px}.language p{color:#7168aa;font-size:14px;font-weight:600}
+.hobbies{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.hobby{background:white;padding:25px 15px;border-radius:16px;text-align:center;border:1px solid #eeeaf3;transition:.3s}.hobby:hover{transform:translateY(-5px);box-shadow:0 12px 25px rgba(50,45,70,.08)}.hobby-icon{font-size:30px;margin-bottom:10px}.hobby p{color:#555665;font-weight:600;font-size:14px}
+.contact{text-align:center;padding:60px 30px;background:linear-gradient(135deg,#eeeaff,#e4f4ef);border-radius:24px}.contact h2{font-size:36px;margin-bottom:12px}.contact p{color:#656674;margin-bottom:25px}.contact-button{display:inline-block;background:white;padding:12px 24px;border-radius:10px;color:#665e96;font-weight:600;box-shadow:0 8px 20px rgba(60,55,90,.08)}
+footer{text-align:center;padding:35px;color:#858694;font-size:13px;border-top:1px solid #eeeaf3}
+@media(max-width:800px){nav{padding:15px 20px}.nav-links{display:none}.hero{min-height:auto;padding:70px 25px}.hero-container{grid-template-columns:1fr;text-align:center}.hero-description{margin:auto}.hero-buttons{justify-content:center}.profile-area{min-height:390px}.about-grid{grid-template-columns:1fr}.hobbies{grid-template-columns:repeat(2,1fr)}.languages{grid-template-columns:1fr}.experience-top{flex-direction:column}.date{white-space:normal}}
+@media(max-width:500px){.hero h1{font-size:45px}.hero-buttons{flex-direction:column}.button{text-align:center}.education-item{grid-template-columns:1fr}.profile-photo{width:240px;height:300px}.photo-background{width:290px;height:290px}main{padding:60px 18px}}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">VG.</div>
+<div class="nav-links">
+<a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#languages">Languages</a><a href="#hobbies">Hobbies</a>
+</div>
+</nav>
+
+<header class="hero">
+<div class="hero-container">
+<div>
+<span class="intro-label">Hello, I'm Vanessa 👋</span>
+<h1>Industrial Engineer <span>| Master's Student.</span></h1>
+<h2>Process improvement · Business · Continuous learning</h2>
+<p class="hero-description">I'm an Industrial Engineer from Colombia with a background in process improvement and a passion for business, learning, and personal growth. Currently, I'm pursuing a Master's degree in Business Administration.</p>
+<div class="hero-buttons">
+<a href="#about" class="button primary-button">About Me</a>
+<a href="#experience" class="button secondary-button">My Experience</a>
+</div>
+</div>
+
+<div class="profile-area">
+<div class="photo-background"></div>
+<img src="profile.jpg" alt="Vanessa Gonzalez" class="profile-photo">
+<div class="floating-card card-one">🎓 Master's Student</div>
+<div class="floating-card card-two">⚙️ Industrial Engineer</div>
+</div>
+</div>
+</header>
+
+<main>
+
+<section id="about">
+<div class="section-heading"><span>Get to know me</span><h2>About Me</h2></div>
+<div class="about-grid">
+<div class="about-card"><p>My name is Vanessa Gonzalez. I am an Industrial Engineer from Colombia. I graduated from the Pedagogical and Technological University of Colombia (UPTC), where I also completed a specialization in Improvement and Processes.</p></div>
+<div class="about-card"><p>My academic and professional journey has developed my interest in process improvement, efficiency, problem solving, and business management. Currently, I am pursuing a Master's degree in Business Administration at Caroline University in Los Angeles, California.</p></div>
+</div>
+</section>
+
+<section id="education">
+<div class="section-heading"><span>My background</span><h2>Education</h2></div>
+<div class="education-list">
+
+<div class="education-item">
+<div class="education-icon">🎓</div>
+<div><h3>Master's Degree in Business Administration</h3><p>Caroline University · Los Angeles, California<br>Currently pursuing</p></div>
+</div>
+
+<div class="education-item">
+<div class="education-icon">📈</div>
+<div><h3>Specialization in Improvement and Processes</h3><p>Pedagogical and Technological University of Colombia (UPTC)</p></div>
+</div>
+
+<div class="education-item">
+<div class="education-icon">⚙️</div>
+<div><h3>Bachelor's Degree in Industrial Engineering</h3><p>Pedagogical and Technological University of Colombia (UPTC)</p></div>
+</div>
+
+</div>
+</section>
+
+<section id="experience">
+<div class="section-heading"><span>My journey</span><h2>Professional Experience</h2></div>
+<div class="experience-card">
+<div class="experience-top">
+<div><h3>Industrial Engineering Intern</h3><div class="company">Muebles Venecia · Tunja, Colombia</div></div>
+<div class="date">2021 – 2022</div>
+</div>
+<p>During my internship at Muebles Venecia, I worked in different areas of the company, gaining experience in production, process improvement, and digital content.</p>
+<ul class="experience-list">
+<li>Supported the production and process improvement area by conducting time studies of operational activities.</li>
+<li>Collected and analyzed operation times to support process improvement efforts.</li>
+<li>Later supported the company's website and worked with Photoshop and digital content.</li>
+<li>Gained experience working in a team and adapting to different responsibilities within the company.</li>
+</ul>
+</div>
+</section>
+
+<section id="skills">
+<div class="section-heading"><span>What I bring</span><h2>Skills</h2></div>
+<div class="skills-container">
+<span class="skill">Excel</span><span class="skill">Process Improvement</span><span class="skill">Time Studies</span><span class="skill">Problem Solving</span><span class="skill">Analytical Thinking</span><span class="skill">Teamwork</span><span class="skill">Communication</span><span class="skill">Responsibility</span><span class="skill">Adaptability</span><span class="skill">Attention to Detail</span><span class="skill">Continuous Learning</span>
+</div>
+</section>
+
+<section id="languages">
+<div class="section-heading"><span>Communication</span><h2>Languages</h2></div>
+<div class="languages">
+<div class="language"><h3>🇨🇴 Spanish</h3><p>Native</p></div>
+<div class="language"><h3>🇺🇸 English</h3><p>Intermediate</p></div>
+<div class="language"><h3>🇰🇷 Korean</h3><p>Beginner</p></div>
+</div>
+</section>
+
+<section id="hobbies">
+<div class="section-heading"><span>Beyond work & studies</span><h2>Things I Enjoy</h2></div>
+<div class="hobbies">
+<div class="hobby"><div class="hobby-icon">📚</div><p>Reading</p></div>
+<div class="hobby"><div class="hobby-icon">🥾</div><p>Hiking</p></div>
+<div class="hobby"><div class="hobby-icon">🎵</div><p>Listening to Music</p></div>
+<div class="hobby"><div class="hobby-icon">🌎</div><p>Studying Languages</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>Let's Connect</h2>
+<p>I'm always interested in connecting with people, learning new things, and exploring new opportunities.</p>
+<a href="mailto:your@email.com" class="contact-button">Get in Touch →</a>
+</div>
+</section>
+
+</main>
+
+<footer><p>© 2026 Vanessa Gonzalez · Personal Website</p></footer>
+
+</body>
+</html>
